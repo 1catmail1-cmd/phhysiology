@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "package": "com.physiology",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "client.mixin.IntercomScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixins": [
+    "mixin.LivingEntityMixin"
+  ]
+}

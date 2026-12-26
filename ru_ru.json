@@ -1,0 +1,17 @@
+{
+  "block.physiology.toilet": "Унитаз",
+  "block.physiology.poop_pile": "Кучка",
+  "item.physiology.toilet_paper": "Туалетная бумага",
+  "key.categories.physiology": "Физиология",
+  "key.physiology.pee": "Малая нужда (зажать)",
+  "key.physiology.poop": "Большая нужда",
+  "hud.physiology.bladder": "Моча",
+  "hud.physiology.bowel": "Кака",
+  "msg.physiology.flushed": "Смыто!",
+  "msg.physiology.need_lower": "Пока не хочется.",
+  "msg.physiology.dirty": "Без бумаги грязновато...",
+  "msg.physiology.intercom_dried": "Домофон высушен и снова работает!",
+  "msg.physiology.intercom_wiped": "Протёрто (влага: %s%%)",
+  "msg.physiology.intercom_already_dry": "Домофон и так сухой.",
+  "msg.physiology.fertilized": "Удобрено!"
+}

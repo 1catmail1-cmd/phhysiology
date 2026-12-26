@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "Q ",
+    "QQ",
+    " B"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "B": "minecraft:stone_button"
+  },
+  "result": {
+    "id": "physiology:toilet",
+    "count": 1
+  }
+}

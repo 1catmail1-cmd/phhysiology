@@ -1,0 +1,146 @@
+{
+  "textures": {
+    "poop": "physiology:block/poop",
+    "particle": "physiology:block/poop"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        1.5,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#poop"
+        },
+        "south": {
+          "texture": "#poop"
+        },
+        "east": {
+          "texture": "#poop"
+        },
+        "west": {
+          "texture": "#poop"
+        },
+        "up": {
+          "texture": "#poop"
+        },
+        "down": {
+          "texture": "#poop"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        1.5,
+        6
+      ],
+      "to": [
+        10,
+        2.75,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#poop"
+        },
+        "south": {
+          "texture": "#poop"
+        },
+        "east": {
+          "texture": "#poop"
+        },
+        "west": {
+          "texture": "#poop"
+        },
+        "up": {
+          "texture": "#poop"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        2.75,
+        7
+      ],
+      "to": [
+        9,
+        3.75,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#poop"
+        },
+        "south": {
+          "texture": "#poop"
+        },
+        "east": {
+          "texture": "#poop"
+        },
+        "west": {
+          "texture": "#poop"
+        },
+        "up": {
+          "texture": "#poop"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        4,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

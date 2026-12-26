@@ -1,0 +1,17 @@
+{
+  "block.physiology.toilet": "Toilet",
+  "block.physiology.poop_pile": "Poop Pile",
+  "item.physiology.toilet_paper": "Toilet Paper",
+  "key.categories.physiology": "Physiology",
+  "key.physiology.pee": "Relieve Bladder (Hold)",
+  "key.physiology.poop": "Relieve Bowel",
+  "hud.physiology.bladder": "Bladder",
+  "hud.physiology.bowel": "Bowel",
+  "msg.physiology.flushed": "Flushed!",
+  "msg.physiology.need_lower": "Not needed yet.",
+  "msg.physiology.dirty": "No toilet paper...",
+  "msg.physiology.intercom_dried": "Intercom panel dried and fixed!",
+  "msg.physiology.intercom_wiped": "Wiped panel (moisture: %s%%)",
+  "msg.physiology.intercom_already_dry": "Intercom panel is already dry.",
+  "msg.physiology.fertilized": "Fertilized!"
+}

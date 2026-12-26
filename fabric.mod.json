@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "physiology",
+  "version": "0.9.0",
+  "name": "Physiology",
+  "description": "Bladder & bowel needs, hold-to-stream extinguishing fire, toilets, poop piles, toilet paper, HUD above hunger bar, and Intercom wet HUD + sticky keys + 50/50 short-circuit.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.physiology.PhysiologyMod"
+    ],
+    "client": [
+      "com.physiology.client.PhysiologyClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "intercom": "*"
+  },
+  "mixins": [
+    "mixins.physiology.json"
+  ]
+}
